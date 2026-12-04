@@ -23,7 +23,7 @@ plugin://script.module.horus/?action=play&id=332d8fdeb9c51385230b8c9448e047ccc4a
 plugin://script.module.horus/?action=play&id=62a5750be4d2218b1064f83afaac4770fd92350d
 #EXTINF:-1 group-title="CHAMPION LEAGUE", LIGA DE Campeones 2
 plugin://script.module.horus/?action=play&id=338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 group-title="DAZN LALIGA", Dazn LaLiga..2da ---->tokio
+#EXTINF:-1 group-title="DAZN LALIGA", Dazn LaLiga---->Aceserve
 plugin://script.module.horus/?action=play&infohash=8a25653a2f774f4ae1062d38a30dcd714d304a3a
 #EXTINF:-1 group-title="DAZN LALIGA", Dazn LaLiga ---> NewEra VI
 plugin://script.module.horus/?action=play&id=3097d7e7ff0fe414711ee067a841168b6f5671cb
